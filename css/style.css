@@ -1,0 +1,550 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Shrikhand&display=swap');
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat","sand-serif";
+}
+body{
+   background-color: rgb(248, 248, 242);
+}
+.colorazul {
+    color: #3a3a8b;
+}
+.colorrojo {
+    color: #f31414;
+}
+.coloramarillo{
+    background-color: #fdf174;
+}
+.negrita {
+    font-weight: 800;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    width: 100%;
+    border-bottom: 5px solid #f7e733;
+}
+
+.logo img{
+    width: 10%;
+    height: 10%;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.3em;
+}
+.btngaleria {
+    background-color: #f31414;
+    border-radius: 8px;
+    color: rgb(255, 255, 255);
+    padding: 5%;
+}
+.menu a:hover {
+    color: #f31414;
+}
+
+.contenido {
+    display: flex;
+    align-items: center;
+    padding: 20px 40px 40px 40px;
+   position: relative;
+}
+
+.titulo {
+    flex-basis: 50%;
+}
+
+.titulo h1 {
+    font-size: 12em;
+    font-weight: 900;
+    line-height: 0.9;
+    position: absolute;
+    top: 50%;                 
+    left: 35px;               
+    margin-top: -20%;
+    text-align: left;         
+    z-index: 2;
+}
+
+.titulo p {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-top: 80%;
+    color: #3a3a8b;
+}
+
+.imagen {
+    display: block;
+     width: 65%;
+    height: 85%;
+    border-radius: 2%;
+    display: block; 
+    margin: 0 auto; 
+    margin-bottom: 5%;
+}
+.contenido .imagen {
+    border-radius: 0%;
+    margin-top: -5%;
+    width: 71%;
+}
+
+.seccion{
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.subtitulos  {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.texto p {
+   max-width: 700px;
+    margin: 0 auto 35px auto;
+    text-align: center;
+    font-size: 1.2em;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+.boton {
+    display: inline-block;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: transform 0.2s ease;
+    background-color: #f0f0f0;
+    border-radius: 6px;
+}
+
+.boton:hover {
+    transform: translateY(-3px);
+}
+
+.historia {
+    background-color: #fa4848;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+/* Sección Artistas */
+.artistas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 100px 40px;
+    position: relative;
+    z-index: 0;
+}
+
+.circuloamarillo::before{
+    content: "";
+    position: absolute;
+    width: 800px;
+    height: 800px;
+    background-color: #fdf174;
+    border-radius: 80% 80% 80% 80% / 80% 80% 80% 80%;
+    right: -400px;
+    z-index: -1;
+}
+.circuloamarillo {
+  overflow: hidden;  
+  isolation: isolate;
+}
+
+.diciplinas {
+    color: white;
+    position: relative;
+    z-index: 1;
+    background-color: #3a3a8b ;
+}
+.footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.lineadetiempo {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1%; 
+}
+
+.evento {
+    display: flex;
+    align-items: flex-start; 
+    justify-content: space-between;
+}
+
+.año {
+    display: flex;
+    flex-direction: column; 
+    font-size: 9em;
+    font-weight: 900;
+    line-height: 1.5;
+    margin-bottom: 8%;
+}
+.barraazul {
+    width: 10%;
+    background-color: #3a3a8b;
+    align-self: flex-start; 
+    height: 1020px;
+}
+
+.intercalado {
+    flex-direction: row-reverse; 
+}
+.evento .subtitulos {
+    color: #fdf174;
+}
+.hidden {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+section{
+    padding: 5%;
+}
+.galeria {
+    padding: 0%;
+}
+ .imagengaleria {
+    width: 100%;
+    height: 400px;
+    object-fit: cover; 
+    display: block;
+}
+
+.categorias {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.categoria-item {
+    flex: 1; 
+    position: relative; 
+}
+
+.titulosgaleria {
+    top: 0;
+    left: 0;
+    font-size: 1.5rem;
+    padding-bottom: 10px;
+    border-bottom: 5px solid  #ff0000;
+}
+
+.categoria-item span {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 1.8rem;
+}
+
+.img-galeria {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin-top: 2%;
+}
+
+.bienvenida {
+    display: flex;
+    gap: 30px;
+    align-items: center; 
+}
+
+.bienvenida .subtitulos {
+    flex-basis: 50%; 
+    color: #3a3a8b;
+    font-size: 2.5rem;
+}
+
+.bienvenida .imagenes {
+    flex-basis: 60%; 
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.gallery {
+  column-count: 4;        
+  column-gap: 15px;      
+  padding: 20px;
+}
+
+.gallery img {
+  width: 100%;            
+  height: auto;           
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(254, 26, 26, 0.244);
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(193, 11, 11, 0.621);
+  text-align: center;
+  padding: 40px;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 70%;
+  border-radius: 10px;
+}
+
+.lightbox-title {
+  color: #fff;
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.lightbox .close {
+  position: absolute;
+  top: 20px; right: 40px;
+  color: #fff;
+  font-size: 40px;
+  cursor: pointer;
+}
+#pagina-disciplinas .texto {
+    display: flex; 
+    align-items: center;
+    position: relative;
+}
+
+#pagina-disciplinas .texto p {
+   padding: 5%;
+}
+
+#pagina-disciplinas .imagen {
+    width: 55%;  
+    height:55%;
+    object-fit: cover;
+    margin-top: 5%;
+}
+.rectanguloamarillo {
+  background-color: #fdf174;
+   border-radius: 2% ;
+   padding: 1%;
+}
+.arquitectura , .diseñotextil , .diseñografico , .artistas{
+  color: #3a3a8b;
+}
+.arquitectura p {
+  text-align: right;
+}
+.diseñoindustrial p {
+  text-align: left;
+}
+.diseñoindustrial {
+   background-color: #fa4848;
+   border-radius: 5% ;
+   color: white;
+}
+
+.texto.diseñografico {
+  position: relative; 
+  overflow: hidden;   
+}
+
+.texto.diseñografico::before {
+  content: "";                
+  position: absolute;        
+  left: 0;                     
+  top: 0;                      
+  width: 40%;               
+  height: 90%;                
+  background-color: #3a3a8b;  
+  z-index: 0;  
+  margin-top: 5%;                
+}
+.texto.diseñografico .imagen {
+  position: relative; 
+  z-index: 1;
+}
+
+.diseñotextil  div,
+.diseñotextil  .imagen {
+    position: relative;
+    z-index: 1;
+}
+
+.titulopagina {
+  font-size: 2em;
+  color: #f31414;
+  font-weight: 900;
+  padding: 2%;
+  text-align: center;
+}
+.frase {
+  color: #3a3a8b;
+  font-weight: 600;
+  font-size: 1.2em;
+  text-align: center;
+}
+#artistas {
+    padding: 5% 10% 15% 10%;
+}
+
+.galeria-artistas {
+  padding: 5%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7%;
+  width: 100%;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.artista {
+  width: 320px;
+  height: 500px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-bottom: 8px solid  #f7e733;
+}
+
+.artista:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(23, 41, 180, 0.25);
+}
+
+.galeria-artistas img {
+  width: 100%;
+  height: 65%;
+  object-fit: cover;
+}
+.nombreartista{
+  font-size: 1.5em;
+}
+
+.card { transition: all 0.3s; cursor: pointer; }
+.card .extra-info { display: none; }
+.card.expand .extra-info { display: block; }
+
+#contactoModal {
+  display: none;
+}
+
+.contact-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: red;
+  color: white;
+  border-radius: 50%;
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2000;
+}
+
+.modal {
+   z-index: 2000;
+ display: flex;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  top: 0;
+  left: 0;
+}
+
+.modal-content {
+  background-color: rgba(255, 255, 255, 0.769);
+  margin: 10% auto;
+  padding: 20px;
+  width: 370px;
+  border-radius: 12px;
+  text-align: center;
+  line-height: 2;
+}
+
+.cerrar {
+  float: right;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input, form textarea {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 2px solid #22297e;
+  width: 100%;
+}
+
+form a:hover {
+  background: rgb(238, 16, 16);
+}
+.marquee-container {
+  width: 100vw; 
+  position: relative; 
+  left: 50%; 
+  transform: translateX(-50%); 
+  height: 50px;
+  background: #3a3a8b;
+  overflow: hidden;
+  margin-top: -65px;
+}
+  .marquee {
+    display: inline-block;
+    white-space: nowrap;
+    animation: scroll 15s linear infinite;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+    line-height: 50px;    
+  }
+
+  @keyframes scroll {
+    from { transform: translateX(60%); }
+    to { transform: translateX(-100%); }
+  }

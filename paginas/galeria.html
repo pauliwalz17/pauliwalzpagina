@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=person" />
+</head>
+<body>
+<header class="header">
+    <a class="logo" href="../index.html"> <img src="../imagenes/logo.png" alt="Logo de la Bauhaus"></a>
+        <nav class="menu">
+            <ul>
+                <li><a class="colorazul" href="historia.html">Historia</a></li>
+                <li><a class="colorazul" href="artistas.html">Artistas</a></li>
+                <li><a class="colorazul" href="diciplinas.html">Disciplinas</a></li>
+                 <li><a class="colorazul" href="juego.html">BauMatch</a></li>
+               <li><a class="btngaleria" href="galeria.html">Galeria</a></li>
+            </ul>
+            </nav>
+            </div>
+</header>
+<main>
+<section class="galeria">
+            <img class="imagengaleria" src="../imagenes/museo.jpg" alt="Imagen de un museo de la bauhaus">
+        </section>
+
+<section class="categorias">
+    <div class="categoria-item">
+        <h3 class="titulosgaleria">DISEÑO</h3>
+        <img class="img-galeria" src="../imagenes/diseñomuebles.jpg" alt="Imagen de diseño de muebles de la bauhaus">
+    </div>
+
+    <div class="categoria-item">
+        <h3 class="titulosgaleria">OBRAS</h3>
+        <img class="img-galeria" src="../imagenes/obras.jpg" alt="Imagen de obras de la bauhaus">
+    </div>
+
+    <div class="categoria-item">
+        <h3 class="titulosgaleria">TIPOGRAFÍA</h3>
+        <img class="img-galeria" src="../imagenes/tipografia.jpg" alt="Imagen de tipografia de la bauhaus">
+    </div>
+</section>
+        
+    <section class="bienvenida">
+                    <h2 class="subtitulos">Bienvenidos a la galería de arte de la Bauhaus</h2>
+                    <img class="imagenes" src="../imagenes/collage.jpg" alt="Imagen de un collage de la bauhaus">
+    </section>
+    <section class="coleccion">
+                <h3 class="titulosgaleria">COLECCIÓN</h3>
+                <div class="gallery">
+                    <img src="../imagenes/galeria5.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Rietveld Schröder House” (1924, Gerrit Rietveld)">
+                    <img src="../imagenes/galeria1.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Silla Roja y Azul” (Red and Blue Chair, 1917, Gerrit Rietveld)">
+                    <img src="../imagenes/galeria4.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Mesas nido de Marcel Breuer">
+                    <img src="../imagenes/galeria7.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Lámpara de escritorio Wagenfeld” (Bauhaus, 1924, Wilhelm Wagenfeld)">
+                    <img src="../imagenes/galeria3.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Silla Wassily” (1925, Marcel Breuer)">
+                    <img src="../imagenes/galeria2.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Silla D40 Cantilever Armchair de Marcel Breuer (1928)">
+                    <img src="../imagenes/galeria6.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Revistero Rietveld” (1923, Gerrit Rietveld)">
+                    <img src="../imagenes/poster.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Oficina Walter Gropius (1923, Walter Gropius)">
+                    <img src="../imagenes/poster2.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Silla Thonet de acero tubular (Mies van der Rohe, 1927)">
+                    <img src="../imagenes/poster3.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Bauhaus Art as Life">
+                    <img src="../imagenes/galeria9.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Silla Barcelona” (1929, Ludwig Mies van der Rohe)">
+                    <img src="../imagenes/galeria10.jpg" alt="Imagen de la coleccion de la bauhaus" data-title="Silla Paimio de Alvar Aalto (1932)">
+                </div>
+        </section>
+
+    <div class="lightbox" id="lightbox">
+  <span class="close">&times;</span>
+  <img class="lightbox-img" id="lightbox-img">
+  <p class="lightbox-title subtitulos" id="lightbox-title"></p>
+</div>
+
+    <div class="contact-button" onclick="abrirModal()">
+    <span class="material-symbols-outlined">
+person
+</span>
+</div>
+
+<div id="contactoModal" class="modal">
+  <div class="modal-content">
+    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+    
+    <h2 class="titulopagina">Contacto</h2>
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+      <a class="boton" type="submit">Enviar</a>
+    </form>
+  </div>
+
+ </main>
+
+   <footer class="footer coloramarillo">
+        <p class="texto">© 2025 | Sitio web sobre la Bauhaus: donde arte y funcionalidad se encuentran.</p>
+    </footer>
+    <script src="../script/script2.js"></script>
+    <script src="../script/script3.js"></script>
+</body>
+</html> 

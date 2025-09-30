@@ -1,0 +1,89 @@
+   <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+   <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=person" />
+</head>
+<body>
+<header class="header">
+    <a class="logo" href="../index.html"> <img src="../imagenes/logo.png" alt="Logo de la Bauhaus"></a>
+        <nav class="menu">
+            <ul>
+                <li><a class="colorazul" href="historia.html">Historia</a></li>
+                <li><a class="colorazul" href="artistas.html">Artistas</a></li>
+                <li><a class="colorazul" href="diciplinas.html">Disciplinas</a></li>
+                 <li><a class="colorazul" href="juego.html">BauMatch</a></li>
+                 <li><a class="btngaleria" href="galeria.html">Galeria</a></li>
+            </ul>
+            </nav>
+            </div>
+</header>
+   <main id="pagina-disciplinas">
+<section>
+    <h2 class="titulopagina">Arte y funcion</h2>
+    <p class="frase">La Bauhaus fue un crisol de disciplinas creativas, donde la colaboración entre diferentes áreas dio lugar a innovaciones que aún hoy inspiran el diseño moderno.</p>
+       
+    <section class="texto arquitectura">
+        <img class="imagen" src="../imagenes/arquitectura.jpg" alt="Imagen de arquitectura de la bauhaus">
+            <div class="rectanguloamarillo">
+            <h2 class="subtitulos ">Arquitectura</h2>
+                <p>La arquitectura en la Bauhaus se destacó por su <span class="negrita">enfoque innovador</span> que buscaba <span class="negrita">integrar el diseño arquitectónico con otras artes y disciplinas</span>, logrando un equilibrio entre <span class="negrita">funcionalidad y estética</span>. Sus edificios se caracterizaron por el uso de <span class="negrita">materiales modernos</span> como el <span class="negrita">acero, el vidrio y el hormigón</span>, que permitían crear <span class="negrita">espacios amplios, luminosos y versátiles</span>. Además, se adoptaron <span class="negrita">formas geométricas simples y líneas puras</span>, alejándose de la ornamentación tradicional para dar paso a un <span class="negrita">lenguaje arquitectónico claro y racional</span>.</p> </div>   
+            </section>
+
+        <section class="texto diseñoindustrial">
+           
+            <div>
+                <h2 class="subtitulos">Diseño industrial</h2>
+                <p>En el <span class="negrita">diseño industrial</span> de la Bauhaus se crearon objetos cotidianos como muebles, utensilios y electrodomésticos, siempre con la intención de combinar <span class="negrita">simplicidad y funcionalidad</span>. Se priorizaba que cada pieza pudiera ser <span class="negrita">producida en serie</span>, lo que permitía <span class="negrita">acercar el buen diseño a un público más amplio</span>. Los objetos se caracterizaban por sus <span class="negrita">formas geométricas</span>, la <span class="negrita">ausencia de adornos innecesarios</span> y el uso de <span class="negrita">materiales modernos</span> como el <span class="negrita">acero tubular, la madera contrachapada y el vidrio</span>. De esta manera, la Bauhaus sentó las bases de un <span class="negrita">diseño industrial práctico, accesible y estéticamente innovador</span>.</p> </div>
+                 <img class="imagen" src="../imagenes/diseñoindustrial.jpg" alt="Imagen de diseño industrial de la bauhaus">
+            </section>
+
+          <section class="texto diseñografico">
+             <img class="imagen" src="../imagenes/diseñografico.jpg" alt="Imagen de diseño grafico de la bauhaus">
+            <div>
+                <h2 class="subtitulos">Diseño grafico</h2>
+                <p>En el <span class="negrita">diseño gráfico de la Bauhaus</span> se establecieron <span class="negrita">principios que marcaron un antes y un después en la comunicación visual</span>. Se utilizó la <span class="negrita">tipografía sans-serif</span> por su <span class="negrita">claridad y legibilidad</span>, acompañada de <span class="negrita">colores primarios y formas geométricas</span> que transmitían un mensaje directo y moderno. La escuela buscaba <span class="negrita">eliminar lo decorativo innecesario</span> para lograr una <span class="negrita">comunicación visual simple, racional y efectiva</span>. Estos aportes no solo definieron la estética gráfica de la época, sino que también se convirtieron en la <span class="negrita">base del diseño gráfico moderno</span>, influyendo en carteles, publicidad y sistemas visuales hasta la actualidad.</p></div>
+            </section>
+
+          <section class="texto diseñotextil circuloamarillo">
+            <div>
+                <h2 class="subtitulos">Diseño textil</h2>
+                <p>En el <span class="negrita">diseño textil de la Bauhaus</span> se exploraron <span class="negrita">nuevas técnicas de tejido y se experimentó con materiales innovadores</span> para lograr creaciones tanto <span class="negrita">estéticas como funcionales</span>. Los <span class="negrita">talleres textiles, en su mayoría liderados por mujeres</span>, se convirtieron en espacios de gran experimentación, donde se aplicaban <span class="negrita">principios geométricos, uso de colores contrastantes y patrones abstractos</span>. Estos diseños no solo tenían un valor decorativo, sino también práctico, ya que se pensaban para su <span class="negrita">producción en serie y aplicación en interiores, muebles y arquitectura</span>. Así, el diseño textil de la Bauhaus trascendió lo artesanal para convertirse en un <span class="negrita">componente esencial del diseño moderno</span>.</p>
+            </div>  
+            <img class="imagen" src="../imagenes/diseñotextil.jpeg" alt="Imagen de diseño textil de la bauhaus">
+            </section>
+    </section>
+       <div class="contact-button" onclick="abrirModal()">
+        <span class="material-symbols-outlined">
+person
+</span>
+</div>
+
+<div id="contactoModal" class="modal">
+  <div class="modal-content">
+    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+    
+    <h2 class="titulopagina">Contacto</h2>
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+      <a class="boton" type="submit">Enviar</a>
+    </form>
+  </div>
+</main>
+   <footer class="footer coloramarillo">
+        <p class="texto">© 2025 | Sitio web sobre la Bauhaus: donde arte y funcionalidad se encuentran.</p>
+    </footer> 
+    <script src="../script/script2.js"></script>
+</body>
+</html>

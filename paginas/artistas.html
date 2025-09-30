@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=person" />
+</head>
+<body>
+<header class="header">
+    <a class="logo" href="../index.html"> <img src="../imagenes/logo.png" alt="Logo de la Bauhaus"></a>
+        <nav class="menu">
+            <ul>
+              
+                <li><a class="colorazul" href="historia.html">Historia</a></li>
+                <li><a class="colorazul" href="artistas.html">Artistas</a></li>
+                <li><a class="colorazul" href="diciplinas.html">Disciplinas</a></li>
+                 <li><a class="colorazul" href="juego.html">BauMatch</a></li>
+                <li><a class="btngaleria" href="galeria.html">Galeria</a></li>
+            </ul>
+            </nav>
+            </div>
+</header>
+<main>
+  <section id="artistas">
+  <h2 class="titulopagina">Artistas Destacados de la Bauhaus</h2>
+  <p class=" frase">La Bauhaus reunió a artistas y diseñadores que transformaron el arte, el diseño y la arquitectura con ideas innovadoras y funcionales.</p>
+
+  <div class="galeria-artistas">
+     <div class="artista card" onclick="this.classList.toggle('expand')">
+      <img class="imagen" src="../imagenes/waltergropius.jpg" alt="Walter Gropius">
+      <h3 class="titulopagina nombreartista">Walter Gopius</h3>
+      <p class="extra-info texto">Fundador de la Bauhaus, arquitecto que impulsó la unión arte-diseño.</p>
+    </div>
+
+     <div class="artista card" onclick="this.classList.toggle('expand')">
+      <img class="imagen" src="../imagenes/Wassily_kandinsky.jpg" alt="Wassily Kandinsky">
+      <h3 class="titulopagina nombreartista">Wassily Kandinsky</h3>
+      <p class="extra-info texto">Pionero del arte abstracto, combinó color y forma para expresar emociones.</p>
+    </div>
+
+     <div class="artista card" onclick="this.classList.toggle('expand')">
+      <img class="imagen" src="../imagenes/paulklee.jpeg" alt="Paul Klee">
+      <h3 class="titulopagina nombreartista">Paul Klee</h3>
+      <p class="extra-info texto">Exploró la geometría y el color, influenciando la enseñanza de la Bauhaus.</p>
+    </div>
+
+    <div class="artista card" onclick="this.classList.toggle('expand')">
+      <img class="imagen" src="../imagenes/Ludwig_Mies_van_der_Rohe.jpg" alt="Mies van der Rohe">
+      <h3 class="titulopagina nombreartista">Ludwig Mies van der Rohe</h3>
+      <p class="extra-info texto">Arquitecto clave del funcionalismo, famoso por su lema “menos es más”.</p>
+    </div>
+
+     <div class="artista card" onclick="this.classList.toggle('expand')">
+      <img class="imagen" src="../imagenes/lillyReich.jpg" alt="Lilly Reich">
+      <h3 class="titulopagina nombreartista">Lilly Reich</h3>
+      <p class="extra-info texto">Destacada diseñadora alemana de la Bauhaus, reconocida por sus trabajos en mobiliario y diseño de interiores</p>
+    </div>
+
+      <div class="artista card" onclick="this.classList.toggle('expand')">
+        <img class="imagen" src="../imagenes/Marcel_Breuer.jpg" alt="Marcel Breuer">
+        <h3 class="titulopagina nombreartista">Marcel Breuer</h3>
+        <p class="extra-info texto">Diseñador de muebles innovadores, como la silla Wassily.</p>
+  </div>
+
+    <div class="artista card" onclick="this.classList.toggle('expand')">
+        <img class="imagen" src="../imagenes/annialbers.jpg" alt="Anni Albers">
+        <h3 class="titulopagina nombreartista">Anni Albers</h3>
+        <p class="extra-info texto">Maestra en el taller textil, exploró nuevas técnicas y materiales en el tejido moderno.</p>
+  </div>
+
+    <div class="artista card" onclick="this.classList.toggle('expand')">
+        <img class="imagen" src="../imagenes/Johannes_Itten.jpg" alt="Johannes Itten">
+        <h3 class="titulopagina nombreartista">Johannes Itten</h3>
+        <p class="extra-info texto">Docente de la Bauhaus, desarrolló una influyente teoría del color basada en contrastes.</p>
+  </div>
+
+  <div class="artista card" onclick="this.classList.toggle('expand')">
+        <img class="imagen" src="../imagenes/laszloMoholy.jpg" alt="László Moholy-Nagy">
+        <h3 class="titulopagina nombreartista">László Moholy-Nagy</h3>
+        <p class="extra-info texto">Experimentó con fotografía, tipografía y cine, llevando la Bauhaus hacia lo moderno.</p>
+  </div>
+  </div>
+</section>
+   <div class="contact-button" onclick="abrirModal()">
+        <span class="material-symbols-outlined">
+person
+</span>
+</div>
+
+<div id="contactoModal" class="modal">
+  <div class="modal-content">
+    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+    
+    <h2 class="titulopagina">Contacto</h2>
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+      <a class="boton" type="submit">Enviar</a>
+    </form>
+  </div>
+
+</main>
+  <footer class="footer coloramarillo">
+        <p class="texto">© 2025 | Sitio web sobre la Bauhaus: donde arte y funcionalidad se encuentran.</p>
+    </footer>
+<script src="../script/script2.js"></script>
+</body>
+</html>

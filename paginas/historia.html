@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=person" />
+</head>
+<body>
+<header class="header">
+    <a class="logo" href="../index.html"> <img src="../imagenes/logo.png" alt="Logo de la Bauhaus"></a>
+        <nav class="menu">
+            <ul>
+                <li><a class="colorazul" href="historia.html">Historia</a></li>
+                <li><a class="colorazul" href="artistas.html">Artistas</a></li>
+                <li><a class="colorazul" href="diciplinas.html">Disciplinas</a></li>
+              <li><a class="colorazul" href="juego.html">BauMatch</a></li>
+                <li><a class="btngaleria" href="galeria.html">Galeria</a></li>
+            </ul>
+            </nav>
+            </div>
+</header>
+<main class="lineadetiempo">
+     <h2 class="titulopagina">Un antes y un despues en el diseño</h2>
+    <p class="frase">Desde su origen en 1919, la Bauhaus marcó el inicio de una nueva era en la historia del arte y el diseño.</p>
+    <section class="evento ">
+            <div class="año colorrojo hidden">
+                <span>1</span>
+                <span>9</span>
+                <span>1</span>
+                <span>9</span>
+            </div>
+            <section class="texto paghistoria hidden">
+                <h2 class="subtitulos hidden">WEIMER</h2>
+                <p class="hidden"><p>La Bauhaus fue fundada en <span class="negrita">1919</span> en <span class="negrita">Weimar</span> por el arquitecto <span class="negrita">Walter Gropius</span>, en un momento de grandes transformaciones sociales tras la Primera Guerra Mundial. Su propuesta era <span class="negrita">revolucionaria</span>: <span class="negrita">unificar arte, artesanía y diseño</span> en una sola escuela, rompiendo con la separación tradicional entre las bellas artes y los oficios. Desde sus inicios se buscó formar creadores capaces de concebir objetos y espacios <span class="negrita">funcionales, estéticos y adaptados a la vida moderna</span>. El <span class="negrita">manifiesto de la Bauhaus</span>, acompañado por la famosa imagen de la <span class="negrita">catedral de Lyonel Feininger</span>, simbolizaba este ideal de integración. Allí comenzó una etapa de intensa <span class="negrita">experimentación</span> con talleres donde pintores, arquitectos y artesanos trabajaban juntos, sentando las bases de lo que luego sería una de las mayores <span class="negritas">influencias en el diseño y la arquitectura del siglo XX</span>.</p>    <img  class="imagen hidden" src="../imagenes/weimer1919.jpg" alt="Imagen de la BAUHAUS de Weimer">
+            </section>
+            <div class="barraazul hidden"></div>
+        </section>
+
+        <section class="evento intercalado hidden">
+            <div class="año colorrojo hidden">
+                <span>1</span>
+                <span>9</span>
+                <span>2</span>
+                <span>5</span>
+            </div>
+            <div class="texto hidden">
+                <h2 class="subtitulos hidden"> DESSAU</h2>
+                <p class="hidden"><p>En <span class="negrita">1925</span> la Bauhaus se trasladó de Weimar a <span class="negrita">Dessau</span>, ciudad industrial que ofrecía mejores condiciones para su desarrollo. Allí, <span class="negrita">Walter Gropius</span> diseñó un <span class="negrita">edificio especialmente pensado para la escuela</span>, que se convirtió en un <span class="negrita">ícono de la arquitectura moderna</span>. Su diseño incorporaba elementos innovadores como las <span class="negrita">fachadas acristaladas</span>, que permitían mayor luminosidad, y las <span class="negrita">estructuras con marcos de acero</span>, que daban flexibilidad y ligereza a la construcción. Este edificio no solo reflejaba los principios de la Bauhaus de <span class="negrita">unir arte, diseño y funcionalidad</span>, sino que además marcó un hito que influenciaría profundamente la <span class="negrita">arquitectura del siglo XX</span>.</p>   <img class="imagen hidden" src="../imagenes/dessau.jpg" alt="Imagen de la BAUHAUS de Dessau">
+            </div>
+            <div class="barraazul hidden"></div>
+        </section>
+        
+         <section class="evento hidden">
+            <div class="año colorrojo hidden">
+                <span>1</span>
+                <span>9</span>
+                <span>3</span>
+                <span>2</span>
+            </div>
+            <div class="texto hidden">
+                <h2 class="subtitulos hidden">BERLIN</h2>
+                <p class="hidden"><p><span class="negrita">Mies van der Rohe</span> asumió la <span class="negrita">dirección de la Bauhaus en 1930</span>, en un contexto muy complejo. <span class="negrita">Rediseñó el plan de estudios</span>, otorgando mayor relevancia a la <span class="negrita">arquitectura como disciplina central</span> y creando un nuevo departamento de diseño de interiores, dirigido por <span class="negrita">Lily Reich</span>, una de las figuras femeninas más influyentes de la escuela. Bajo su gestión, la Bauhaus intentó mantener su carácter innovador y experimental, aunque las <span class="negrita">tensiones políticas en Alemania</span> fueron cada vez más fuertes. El ascenso del <span class="negrita">nacionalsocialismo</span> llevó a que la Bauhaus fuera constantemente atacada por considerársela “degenerada” y contraria a los valores del régimen. A pesar de <span class="negrita">trasladar la escuela a Berlín en 1932</span> para asegurar su continuidad, las presiones políticas y los problemas financieros se hicieron insostenibles. Finalmente, en <span class="negrita">1933</span>, Mies tomó la difícil decisión de <span class="negrita">cerrar la institución</span>.</p>
+                <img class="imagen hidden" src="../imagenes/berlin.jpg" alt="Imagen de la Bauhaus de Berlin">
+            </div>
+            <div class="barraazul hidden"></div>
+        </section>
+    </section>
+     <div class="contact-button" onclick="abrirModal()">
+        <span class="material-symbols-outlined">
+person
+</span>
+</div>
+
+<div id="contactoModal" class="modal">
+  <div class="modal-content">
+    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+    
+    <h2 class="titulopagina">Contacto</h2>
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+      <a class="boton" type="submit">Enviar</a>
+    </form>
+  </div>
+</main>
+    <footer class="footer coloramarillo">
+        <p class="texto">© 2025 | Sitio web sobre la Bauhaus: donde arte y funcionalidad se encuentran.</p>
+    </footer>
+<script src="../script/script.js"></script>
+<script src="../script/script2.js"></script>
+</body>
+
+</html>
